@@ -2,21 +2,21 @@ class Maestro < Formula
   desc "Multi-session Claude Code orchestrator with Matrix-style TUI"
   homepage "https://github.com/CarlosDanielDev/maestro"
   license "MIT"
-  version "0.34.0-nightly.20261202"
+  version "0.34.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/CarlosDanielDev/maestro/releases/download/v0.34.0-nightly.20261202/maestro-v0.34.0-nightly.20261202-aarch64-apple-darwin.tar.gz"
-      sha256 "9707f8aaa4daad59292dcf1788c0edca24ae3af7ebffb04db6ea59eb6f68a04b"
+      url "https://github.com/CarlosDanielDev/maestro/releases/download/v0.34.0/maestro-v0.34.0-aarch64-apple-darwin.tar.gz"
+      sha256 "aabfdb47bbb8e999821a0130c43c08099c9c5ed25d34020b91bd1c66fc924137"
     else
-      url "https://github.com/CarlosDanielDev/maestro/releases/download/v0.34.0-nightly.20261202/maestro-v0.34.0-nightly.20261202-x86_64-apple-darwin.tar.gz"
-      sha256 "20656c8ee733054d50bc5f2d6ac5d57e779151157a8ac94fcb30af33f8655c41"
+      url "https://github.com/CarlosDanielDev/maestro/releases/download/v0.34.0/maestro-v0.34.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b6a612b96c20e3b63a48971f9ccfbe3c2bf3601a4491c487ed2defd85dea6249"
     end
   end
 
   on_linux do
-    url "https://github.com/CarlosDanielDev/maestro/releases/download/v0.34.0-nightly.20261202/maestro-v0.34.0-nightly.20261202-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "ae93803c54ae54294582dab721ef04b18a244611ec87d600886bf227561aa021"
+    url "https://github.com/CarlosDanielDev/maestro/releases/download/v0.34.0/maestro-v0.34.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "2ca32492a21e5e72410b0eb764a6f9c941c9328e5392b256fdc8ab906fb11815"
   end
 
   def install
