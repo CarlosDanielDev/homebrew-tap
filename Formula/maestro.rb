@@ -1,5 +1,5 @@
 class Maestro < Formula
-  desc "Multi-session Claude Code orchestrator with Matrix-style TUI"
+  desc "Turns GitHub issues into tested, gated PRs using local AI coding CLIs"
   homepage "https://github.com/CarlosDanielDev/maestro"
   license "MIT"
   version "0.34.0"
@@ -21,6 +21,10 @@ class Maestro < Formula
 
   def install
     bin.install "maestro"
+    man1.install "maestro.1"
+    bash_completion.install "completions/maestro.bash" => "maestro"
+    zsh_completion.install "completions/_maestro"
+    fish_completion.install "completions/maestro.fish"
   end
 
   test do
